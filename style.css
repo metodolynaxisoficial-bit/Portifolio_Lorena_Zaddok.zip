@@ -26,3 +26,9 @@
 .contact-actions .button{margin-top:0}
 @media(max-width:1050px){.site-cards{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.lyn-site-grid{grid-template-columns:1fr 1fr;gap:12px}.lyn-site-grid figure:last-child{grid-column:1/-1}.lyn-site-grid figure:last-child img{aspect-ratio:16/10}.site-cards{grid-template-columns:1fr}.site-card h3{font-size:2rem}.contact-actions{flex-direction:column;align-items:stretch}}
+
+.project figure .project-video{width:100%;height:auto;display:block;background:#0c0b0a}
+.brand-mark{display:block;width:min(250px,60%);height:auto;margin:0 0 24px;border:1px solid #3b3128}
+.signature-mark{display:block;width:min(300px,78%);height:auto;margin-top:26px}
+footer .signature-mark{width:min(230px,55vw);margin:0}
+@media(max-width:760px){.signature-mark{width:min(260px,80%)}footer .signature-mark{width:160px}}
