@@ -32,3 +32,8 @@
 .signature-mark{display:block;width:min(300px,78%);height:auto;margin-top:26px}
 footer .signature-mark{width:min(230px,55vw);margin:0}
 @media(max-width:760px){.signature-mark{width:min(260px,80%)}footer .signature-mark{width:160px}}
+
+.video-figure{margin-top:34px;padding:16px;background:#201c18;border:1px solid #4b3b2b}
+.video-figure figcaption{font-size:10px;letter-spacing:.1em;color:var(--muted);margin-top:16px}
+.brand-mark-wide{width:min(320px,72%);border-color:#4b3b2b}
+@media(max-width:760px){.video-figure{padding:10px}.brand-mark,.brand-mark-wide{width:min(220px,66%)}}
