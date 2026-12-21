@@ -143,3 +143,9 @@ footer .signature-mark{width:min(230px,55vw);margin:0}
 .site-video figcaption a:hover{color:var(--ink)}
 @media(max-width:1250px){.site-video-grid{grid-template-columns:1fr 1fr}.site-video.vertical{max-width:320px}}
 @media(max-width:700px){.site-video-grid{grid-template-columns:1fr}}
+/* mapa do polimatismo em imagem */
+.polimatismo-map{margin:90px 0 0}
+.polimatismo-map .image-button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.polimatismo-map img{width:100%;height:auto;display:block;border:1px solid #3a2e22}
+.polimatismo-map figcaption{color:var(--gold);font-size:10.5px;letter-spacing:.16em;padding-top:14px}
+.story-covers p{color:var(--muted);font-size:14px;line-height:1.75;margin:12px 0 0}
