@@ -129,3 +129,17 @@ footer .signature-mark{width:min(230px,55vw);margin:0}
 .story-covers figcaption{color:var(--gold);font-size:10.5px;letter-spacing:.12em;padding-top:12px;border-top:1px solid #59442f;margin-top:12px}
 @media(max-width:1050px){.story-covers{grid-column:1}}
 @media(max-width:560px){.story-covers{grid-template-columns:1fr}}
+/* sites: quatro cards e filmagens de tela */
+@media(min-width:1051px){.site-cards{grid-template-columns:repeat(2,1fr)}}
+.site-videos{border-top:1px solid #3a2e22;padding-top:56px;margin:20px 0 46px}
+.site-videos h3{margin:14px 0 14px;line-height:1.05}
+.site-videos-intro{color:var(--muted);max-width:620px;font-size:15px;margin:0 0 34px}
+.site-video-grid{display:grid;grid-template-columns:repeat(3,1fr) .55fr;gap:26px;align-items:start}
+.site-video{margin:0}
+.site-video video{width:100%;height:auto;display:block;background:#0c0b0a;border:1px solid #4b3b2b}
+.site-video figcaption{padding:14px 0;border-bottom:1px solid #59442f;display:flex;flex-direction:column;gap:6px}
+.site-video figcaption span{color:var(--gold);font-size:10.5px;letter-spacing:.14em}
+.site-video figcaption a{color:var(--muted);font-size:13px;text-decoration:none}
+.site-video figcaption a:hover{color:var(--ink)}
+@media(max-width:1250px){.site-video-grid{grid-template-columns:1fr 1fr}.site-video.vertical{max-width:320px}}
+@media(max-width:700px){.site-video-grid{grid-template-columns:1fr}}
