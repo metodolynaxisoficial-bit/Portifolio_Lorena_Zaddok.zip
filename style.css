@@ -149,3 +149,18 @@ footer .signature-mark{width:min(230px,55vw);margin:0}
 .polimatismo-map img{width:100%;height:auto;display:block;border:1px solid #3a2e22}
 .polimatismo-map figcaption{color:var(--gold);font-size:10.5px;letter-spacing:.16em;padding-top:14px}
 .story-covers p{color:var(--muted);font-size:14px;line-height:1.75;margin:12px 0 0}
+/* obras: capa + cards de sintese */
+.story>.obra-block,.story>.obras{margin:0 0 72px}
+.obras{display:grid;gap:64px}
+.obra-block{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:4vw;align-items:start;border-top:1px solid #3a2e22;padding-top:40px}
+.obra-cover{margin:0}
+.obra-cover .image-button,.card-strip .image-button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.obra-cover img{width:100%;height:auto;display:block;border:1px solid #3a2e22}
+.obra-cover figcaption{color:var(--gold);font-size:10.5px;letter-spacing:.13em;padding-top:12px;margin-top:12px;border-top:1px solid #59442f;line-height:1.6}
+.card-strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,30%);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin;scrollbar-color:#8a6d45 transparent}
+.card-strip.stories{grid-auto-columns:minmax(180px,22%)}
+.card-strip figure{margin:0;scroll-snap-align:start}
+.card-strip img{width:100%;height:auto;display:block;border:1px solid #3a2e22}
+.card-strip figcaption{color:var(--muted);font-size:10.5px;letter-spacing:.13em;padding-top:10px}
+@media(max-width:860px){.obra-block{grid-template-columns:1fr}.obra-cover{max-width:300px}.card-strip{grid-auto-columns:72%}.card-strip.stories{grid-auto-columns:52%}}
+@media(min-width:861px){.card-strip,.card-strip.stories{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);grid-auto-columns:auto;overflow:visible;gap:22px 18px;padding-bottom:0}}
