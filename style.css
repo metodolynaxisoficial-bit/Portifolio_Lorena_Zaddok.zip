@@ -117,3 +117,15 @@ footer .signature-mark{width:min(230px,55vw);margin:0}
 
 /* foto do hero: rosto ancorado no topo para nao cortar os olhos */
 .hero-art>img{object-position:center 4%}
+.episode-grid.inner{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px 4vw;margin:26px 0 30px}
+.episode-grid.inner .episode>span{letter-spacing:.17em}
+.episode-grid.inner .episode p{margin-top:10px}
+.story-sub{font-family:var(--serif);font-weight:500;font-size:clamp(1.5rem,2vw,1.95rem);color:var(--gold);margin:46px 0 16px;line-height:1.2}
+.story-figure.wide img{max-width:none}
+.story-figure.wide figcaption{max-width:none}
+.story-covers{grid-column:2;display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px;max-width:640px}
+.story-covers figure{margin:0}
+.story-covers img{width:100%;height:auto;border:1px solid #3a2e22;display:block}
+.story-covers figcaption{color:var(--gold);font-size:10.5px;letter-spacing:.12em;padding-top:12px;border-top:1px solid #59442f;margin-top:12px}
+@media(max-width:1050px){.story-covers{grid-column:1}}
+@media(max-width:560px){.story-covers{grid-template-columns:1fr}}
