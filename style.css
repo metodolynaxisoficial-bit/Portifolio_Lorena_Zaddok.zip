@@ -176,3 +176,8 @@ footer .signature-mark{width:min(230px,55vw);margin:0}
 .systems-group+.project{margin-top:60px}
 .demo-note a{color:var(--gold);border-bottom:1px solid #59442f}
 @media(max-width:760px){.systems-group{margin-top:65px}.systems-group+.project{margin-top:42px}}
+.institutional-quote{margin:22px 0 30px;padding:0}
+.institutional-quote p{font-family:var(--serif);font-weight:500;font-size:clamp(30px,3.4vw,46px);line-height:1.18;margin:0;color:inherit}
+.institutional-quote cite{display:block;margin-top:18px;font-style:normal;font-size:12px;letter-spacing:.18em;color:var(--muted)}
+#sob-medida .text-link{display:inline-block;margin-top:22px}
+#sob-medida+.status-note{margin-top:60px}
